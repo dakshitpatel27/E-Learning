@@ -1,0 +1,107 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:bold,bolditalic|Inconsolata:italic|Droid+Sans);
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+.alert {
+    text-align: center;
+    background-color: #0B0C44;
+}
+
+body {
+    height: 800px;
+    justify-content: center;
+    align-items: center;
+    background: #333;
+}
+
+.logo-img img {
+    float: left;
+    margin-top: 30px;
+    height: 60px;
+    padding-bottom: 10px;
+}
+
+nav {
+    padding-top: 20px;
+    margin-left: 70px;
+    width: 100%;
+    height: 75px;
+    line-height: 75px;
+    background-color: rgb(255, 255, 255);
+}
+
+.logo {
+    padding-top: 10px;
+    padding-left: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    float: left;
+    color: #0B0C44;
+    text-decoration: none;
+}
+
+.logo span {
+    color: rgba(172, 14, 13, 255);
+}
+
+nav ul {
+    padding-top: 10px;
+    float: left;
+}
+
+nav li {
+    display: inline block;
+    list-style: none;
+    float: left;
+}
+
+nav li a {
+    font-size: 18px;
+    padding: 0px 30px;
+    color: rgba(172, 14, 13, 255);
+    text-decoration: none;
+}
+
+
+
+
+.fa {
+    padding: 10px;
+    font-size: 20px;
+    width: 40px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 50%;
+  }
+
+  .fa:hover {
+    opacity: 0.7;
+}
+.fa-facebook {
+    background: #3B5998;
+    color: white;
+  }
+  
+  .fa-twitter {
+    background: #55ACEE;
+    color: white;
+  }
+  
+  .fa-google {
+    background: #dd4b39;
+    color: white;
+  }
+  
+  .fa-linkedin {
+    background: #007bb5;
+    color: white;
+  }
+  
+  .fa-instagram {
+    background: #125688;
+    color: white;
+  }
+  
